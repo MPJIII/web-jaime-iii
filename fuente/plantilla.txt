@@ -129,6 +129,7 @@ select{background-image:linear-gradient(45deg,transparent 50%,#333 50%),linear-g
 .det-h2{font-size:1.6rem;margin-top:36px}
 .det-desc{margin-top:12px;max-width:68ch;color:#dcdcdc;display:grid;gap:12px}
 .det-desc p{margin:0}
+.det-video video{display:block;width:100%;max-width:900px;margin-top:12px;border-radius:22px;background:#000}
 .det-grupos{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px;margin-top:14px}
 .det-grupo h3{font-size:1.05rem;letter-spacing:.06em;color:var(--suave);font-weight:600}
 .det-grupo ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
@@ -417,6 +418,7 @@ a.servicio:hover h3{text-decoration:underline;text-underline-offset:4px;text-dec
           <ul class="det-claves" id="det-claves"></ul>
           <h2 class="det-h2">Descripción</h2>
           <div class="det-desc" id="det-desc"></div>
+          <div id="det-video"></div>
           <div id="det-carac"></div>
           <h2 class="det-h2">Ubicación</h2>
           <p class="det-ubic" id="det-ubic"></p>
@@ -859,6 +861,7 @@ function abrirDetalle(id){const i=porId[id];if(!i)return false;
   $("det-claves").replaceChildren(...cl.map(([b,t])=>{const li=document.createElement("li");li.innerHTML="<b></b><span></span>";li.children[0].textContent=b;li.children[1].textContent=t;return li}));
   const desc=(i.descripcion||"").split(/\n\s*\n|\n/).map(t=>t.trim()).filter(Boolean);
   $("det-desc").replaceChildren(...desc.map(t=>{const p=document.createElement("p");p.textContent=t.replace(/\*\*/g,"");return p}));
+  const dv=$("det-video");dv.replaceChildren();if(i.video){const h=document.createElement("h2");h.className="det-h2";h.textContent="Vídeo";const v=document.createElement("video");v.controls=true;v.preload="none";v.playsInline=true;v.poster=i.video.replace(/\.mp4$/,".jpg");v.src=i.video;const w=document.createElement("div");w.className="det-video";w.appendChild(v);dv.append(h,w)}
   const cont=$("det-carac");cont.replaceChildren();
   if(i.caracteristicas&&i.caracteristicas.length){const h=document.createElement("h2");h.className="det-h2";h.textContent="Características";
     const g=document.createElement("div");g.className="det-grupos";
@@ -876,7 +879,7 @@ function abrirDetalle(id){const i=porId[id];if(!i)return false;
   $("det-foto").alt=i.titulo;verFoto(0);
   $("det-pedir").dataset.ref=i.titulo+" (Ref. "+(i.ref||i.id)+")";
   window.scrollTo(0,0);return true}
-function cerrarDetalle(){document.body.classList.remove("viendo-detalle");$("detalle").hidden=true}
+function cerrarDetalle(){document.querySelectorAll("#det-video video").forEach(v=>v.pause());document.body.classList.remove("viendo-detalle");$("detalle").hidden=true}
 const LEGALES=["aviso-legal","privacidad","cookies"];
 function cerrarLegal(){document.body.classList.remove("viendo-legal");document.querySelectorAll(".legal").forEach(x=>x.hidden=true)}
 function ruta(){const h=location.hash.slice(1);

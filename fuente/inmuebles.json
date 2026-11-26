@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-14",
+ "actualizado": "2026-11-26",
  "inmuebles": [
   {
    "id": "111206797",
@@ -34,6 +34,64 @@
     "Génova",
     "Palma de Mallorca"
    ]
+  },
+  {
+   "id": "113176314",
+   "origen": "idealista",
+   "operacion": "venta",
+   "titulo": "Casa mallorquina con piscina y vistas en Valldemossa",
+   "zona": "Valldemossa",
+   "municipio": "Valldemossa",
+   "cat": "Casa",
+   "precio": 2450000,
+   "m2": 331,
+   "hab": 4,
+   "banos": 4,
+   "extras": "piscina · jardín · parking",
+   "badge": "Vistas al mar",
+   "grupo": "Mallorca",
+   "fotos": 27,
+   "carpeta": "Casa Valldemossa",
+   "descripcion": "Título: Casa mallorquina reformada con piscina, jardín y vistas a la bahía de Palma en el centro de Valldemossa\n\nInmobiliaria JAIME III presenta esta casa mallorquina, situada en pleno casco urbano de Valldemossa. Es una de las pocas viviendas del pueblo que reúnen piscina, garaje, jardín y vistas abiertas sobre los tejados, la Cartuja y el valle, hasta la bahía de Palma y Cabrera.\n\nLa casa se ha reformado conservando su carácter original: vigas de madera, suelo de barro hexagonal y chimenea en el salón. Tiene suelo radiante en toda la vivienda, lo que la hace muy confortable también en invierno.\n\nLa planta principal se reparte en un amplio salón con chimenea, cocina-comedor, dormitorios, baños de mármol y vestidor. En la planta baja hay un dormitorio adicional, lavadero, un amplio almacén y garaje cerrado, algo muy difícil de encontrar en el centro de Valldemossa.\n\nEn total tiene 4 dormitorios y 4 baños, con 152 m² de vivienda y 331 m² construidos según Catastro, sobre una parcela de 895 m².\n\nEl exterior es uno de sus grandes atractivos. El jardín, ya consolidado y con pinos, palmeras y frutales, se distribuye en bancales de piedra en seco. Además cuenta con:\n\npiscina con borde de marès, rodeada de césped\nporches con cañizo y un patio con pérgola y suelo empedrado\ncomedor exterior junto a la cocina\nterraza con vistas al pueblo, a la Cartuja, a la bahía de Palma y a Cabrera\n\nDesde la casa se llega a pie a los comercios, restaurantes, la Cartuja y los servicios del pueblo, y Palma está a unos 20 minutos en coche. Es ideal como primera residencia o como casa de vacaciones en plena Serra de Tramuntana, Patrimonio de la Humanidad.\n\nPara más información o para concertar una visita, contacte con Inmobiliaria JAIME III: Miguel Perelló, 691 740 124,.",
+   "caracteristicas": [
+    [
+     "Características básicas",
+     [
+      "Casa o chalet independiente",
+      "2 plantas",
+      "331 m² construidos",
+      "4 habitaciones",
+      "4 baños",
+      "Parcela de 895 m²",
+      "Terraza",
+      "Plaza de garaje incluida en el precio",
+      "Segunda mano/buen estado",
+      "Armarios empotrados",
+      "Trastero",
+      "Orientación sur",
+      "Construido en 1958",
+      "Calefacción central"
+     ]
+    ],
+    [
+     "Equipamiento",
+     [
+      "Piscina",
+      "Jardín"
+     ]
+    ],
+    [
+     "Certificado energético",
+     [
+      "Inmueble exento"
+     ]
+    ]
+   ],
+   "ubicacion": [
+    "Pins, 8",
+    "Valldemossa"
+   ],
+   "video": "videos/113176314.mp4"
   },
   {
    "id": "110321054",
@@ -1140,143 +1198,6 @@
    ]
   },
   {
-   "id": "112808925",
-   "origen": "idealista",
-   "operacion": "alquiler",
-   "titulo": "Ático reformado en la calle Sindicat",
-   "zona": "Sindicat · Centro",
-   "municipio": "Palma",
-   "cat": "Ático",
-   "precio": 2400,
-   "m2": 160,
-   "hab": 2,
-   "banos": 2,
-   "extras": "amueblado · ascensor",
-   "badge": "",
-   "grupo": "Palma",
-   "fotos": 16,
-   "carpeta": "Atico Sindicat reformado",
-   "descripcion": "Exclusivo ático en la calle Sindicato, Palma de Mallorca\n\nEspectacular ático situado en la emblemática calle Sindicato, en pleno centro de Palma, en una finca de nueva reforma que combina diseño contemporáneo, confort y una ubicación privilegiada.\n\nLa propiedad se encuentra en un edificio completamente renovado, con viviendas nuevas y ascensor, ofreciendo un entorno moderno y elegante en una de las zonas más cotizadas de la ciudad.\n\nEl ático dispone de 2 amplias habitaciones, 2 baños completos y 1 aseo, con una distribución funcional pensada para disfrutar de la máxima comodidad. Se entrega completamente amueblado, con un estilo actual y cuidado, listo para entrar a vivir.\n\nUno de sus grandes atractivos es su impresionante terraza privada de 80 m², un espacio excepcional en pleno centro de Palma, ideal para disfrutar del clima mediterráneo, organizar comidas al aire libre, crear una zona chill-out o simplemente relajarse con total comodidad.\n\nUna propiedad única que combina la comodidad de una vivienda moderna, la amplitud de sus espacios exteriores y el privilegio de vivir en una ubicación céntrica, rodeada de comercios, restaurantes, servicios y todos los atractivos del casco histórico de Palma.\n\nUn ático exclusivo para quienes buscan diseño, comodidad y una espectacular terraza en el corazón de Palma.",
-   "caracteristicas": [
-    [
-     "Características",
-     [
-      "Máximo 2 personas",
-      "160 m² construidos, 90 m² útiles",
-      "2 habitaciones",
-      "2 baños",
-      "Terraza",
-      "Segunda mano/buen estado",
-      "Orientación sur",
-      "Amueblado y cocina equipada",
-      "4ª planta exterior",
-      "Con ascensor",
-      "Aire acondicionado",
-      "Consumo: 161 kWh/m² año",
-      "Emisiones: 42 kg CO2/m² año"
-     ]
-    ]
-   ],
-   "ubicacion": [
-    "Calle Del Sindicat, 42",
-    "Barrio Sindicat",
-    "Distrito Ciutat Antigua",
-    "Palma de Mallorca"
-   ],
-   "firma": [
-    [
-     "01_IMG_8002.HEIC",
-     2660833,
-     1791962796
-    ],
-    [
-     "02_IMG_8003.HEIC",
-     2989560,
-     1791962810
-    ],
-    [
-     "03_IMG_8005.HEIC",
-     2392143,
-     1791962828
-    ],
-    [
-     "04_IMG_8006.HEIC",
-     2469677,
-     1791962851
-    ],
-    [
-     "05_IMG_7997.HEIC",
-     2730143,
-     1791962731
-    ],
-    [
-     "06_IMG_7998.HEIC",
-     2904789,
-     1791962742
-    ],
-    [
-     "07_IMG_7999.HEIC",
-     2508073,
-     1791962761
-    ],
-    [
-     "08_IMG_8001.HEIC",
-     2561554,
-     1791962775
-    ],
-    [
-     "09_IMG_8016.HEIC",
-     3174401,
-     1791963168
-    ],
-    [
-     "10_IMG_8018.HEIC",
-     3391285,
-     1791963215
-    ],
-    [
-     "11_IMG_8009.HEIC",
-     3084232,
-     1791962958
-    ],
-    [
-     "12_IMG_8010.HEIC",
-     3107482,
-     1791962976
-    ],
-    [
-     "13_IMG_8014.HEIC",
-     2597857,
-     1791963035
-    ],
-    [
-     "14_IMG_8011.HEIC",
-     2707524,
-     1791963003
-    ],
-    [
-     "15_IMG_8013.HEIC",
-     2411003,
-     1791963023
-    ],
-    [
-     "16_IMG_8012.HEIC",
-     2415706,
-     1791963012
-    ],
-    [
-     "datos.txt",
-     279,
-     1794308174
-    ],
-    [
-     "descripcion.txt",
-     1638,
-     1794308174
-    ]
-   ]
-  },
-  {
    "id": "111650043",
    "origen": "idealista",
    "operacion": "alquiler",
@@ -1335,74 +1256,6 @@
     "Avenida de Jaume III",
     "Barrio Sant Jaume",
     "Distrito Ciutat Antigua",
-    "Palma de Mallorca"
-   ]
-  },
-  {
-   "id": "113072602",
-   "origen": "idealista",
-   "operacion": "alquiler",
-   "titulo": "Piso reformado de temporada junto al mar en Coll d'en Rabassa",
-   "zona": "Coll d'en Rabassa",
-   "municipio": "Palma",
-   "cat": "Piso",
-   "precio": 1500,
-   "m2": 70,
-   "hab": 1,
-   "banos": 2,
-   "extras": "terraza 40 m² · amueblado · temporada",
-   "badge": "Temporada",
-   "grupo": "Palma",
-   "fotos": 27,
-   "carpeta": null,
-   "descripcion": "Apartamento de Temporada en Coll d'en Rabassa - Diseño Mediterráneo a Pasos del Mar\n\nTe presentamos este encantador apartamento de temporada completamente reformado en Coll d'en Rabassa, ubicado a tan solo unos metros de la playa y a 10 minutos de Palma. Un lugar ideal para disfrutar del estilo de vida mediterráneo sin renunciar a la comodidad y la proximidad a todos los servicios.\n\nEspacios Luminosos y Abiertos\n\nEste inmueble de 70 m² construidos y útiles destaca por su diseño contemporáneo y funcional. El salón-comedor es una joya con amplios ventanales que inundan de luz natural cada rincón, con acceso directo a la terraza soleada de 40 m² orientada al sur. La cocina completamente equipada conecta con una terracita posterior donde encontrarás la zona de lavandería, perfecta para mantener todo organizado durante tu estancia.\n\nDormitorios y Baños Completos\n\nDispone de 1 dormitorio doble principal con baño en suite y vestidor convertible en segundo dormitorio simple, ideal si necesitas espacio adicional. Además, cuenta con un segundo baño completo equipado con bañera.\n\nUbicado en 1. º piso exterior con acceso por escaleras en una comunidad con pocos vecinos, lo que asegura tranquilidad y privacidad.\n\nUbicación Estratégica\n\nA pasos de la playa y con acceso inmediato a todos los servicios de Palma. Perfecto para quienes buscan combinar relax playero con la proximidad a la capital.\n\n¡No esperes más, contacta con nosotros para conocer este maravilloso espacio!",
-   "caracteristicas": [
-    [
-     "El anunciante lo ve apropiado para",
-     [
-      "Máximo 2 personas",
-      "Niños"
-     ]
-    ],
-    [
-     "Características básicas",
-     [
-      "70 m² construidos, 67 m² útiles",
-      "1 habitación",
-      "2 baños",
-      "Terraza y balcón",
-      "Segunda mano/buen estado",
-      "Trastero",
-      "Orientación sur",
-      "Amueblado y cocina equipada",
-      "Calefacción individual: Eléctrica"
-     ]
-    ],
-    [
-     "Equipamiento",
-     [
-      "Aire acondicionado"
-     ]
-    ],
-    [
-     "Edificio",
-     [
-      "1ª planta exterior",
-      "Sin ascensor"
-     ]
-    ],
-    [
-     "Certificado energético",
-     [
-      "Consumo: 104,9 kWh/m² año",
-      "Emisiones: 32,9 kg CO2/m² año"
-     ]
-    ]
-   ],
-   "ubicacion": [
-    "Calle Arapiles",
-    "Barrio Coll d'En Rabassa",
-    "Distrito Playa de Palma",
     "Palma de Mallorca"
    ]
   }

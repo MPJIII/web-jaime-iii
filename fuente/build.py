@@ -74,7 +74,7 @@ f = datetime.date.fromisoformat(data.get("actualizado") or datetime.date.today()
 fecha = f"{f.day} de {MESES[f.month - 1]} de {f.year}"
 
 CAMPOS = ["id", "operacion", "titulo", "zona", "municipio", "cat", "precio", "m2", "hab", "banos",
-          "extras", "fotos", "origen", "ref", "descripcion", "caracteristicas", "ubicacion"]
+          "extras", "fotos", "origen", "ref", "descripcion", "caracteristicas", "ubicacion", "video"]
 datos = json.dumps([{k: i.get(k) for k in CAMPOS} for i in items], ensure_ascii=False).replace("</", "<\\/")
 page = (plantilla.replace("<!--FICHAS-->", fichas).replace("<!--DATOS-->", datos)
         .replace("{{NVENTA}}", str(nv)).replace("{{NALQ}}", str(na)).replace("{{FECHA}}", fecha))
